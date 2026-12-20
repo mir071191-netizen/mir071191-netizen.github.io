@@ -1,1 +1,676 @@
-<!doctype html><title>Miroslav Minkov</title><h1>Miroslav Minkov</h1>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Miroslav lives in Maidstone, Kent. He photographs school events, sport and families, studies Software Engineering, and repairs PCs. Free on Monday, Thursday and Friday.">
+<link rel="icon" href="data:,">
+<title>Miroslav | Photography and Software</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#06110a; --bg-2:#0a1a0f; --panel:#0d2013; --panel-2:#122a18;
+    --ink:#f2fff4; --muted:#d6ead8; --faint:#aecdb2;
+    --green:#39ff78; --green-soft:#9dffb8; --acid:#c6ff4a; --amber:#ffb84d;
+    --line:rgba(157,255,184,.2); --line-strong:rgba(57,255,120,.55);
+    --shadow:0 24px 70px rgba(0,0,0,.42);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation:none!important;transition:none!important}
+  }
+  body{
+    margin:0;overflow-x:hidden;color:var(--ink);
+    background:
+      radial-gradient(circle at 88% -10%,rgba(57,255,120,.05),transparent 34rem),
+      radial-gradient(circle at -12% 42%,rgba(198,255,74,.03),transparent 30rem),
+      var(--bg);
+    font-family:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  img{display:block;max-width:100%}
+  a{color:var(--green)}
+  .wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+
+  nav{position:sticky;top:0;z-index:40;background:rgba(6,17,10,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+  .nav-in{min-height:68px;display:flex;align-items:center;gap:6px}
+  .brand{margin-right:auto;color:var(--ink);text-decoration:none;font-size:22px;font-weight:900;letter-spacing:-.04em;text-transform:uppercase;padding:10px 2px}
+  .brand span{color:var(--green)}
+  .nav-link{color:var(--muted);text-decoration:none;font-size:15px;font-weight:700;padding:11px 13px;border-radius:10px;min-height:44px;display:inline-flex;align-items:center}
+  .nav-link:hover,.nav-link:focus-visible{color:var(--ink);background:rgba(57,255,120,.09)}
+  .nav-contact{color:#031108;background:var(--green);font-weight:900;box-shadow:4px 4px 0 rgba(198,255,74,.85)}
+  .nav-contact:hover,.nav-contact:focus-visible{color:#031108;background:var(--green-soft)}
+  @media (max-width:720px){.nav-link:not(.nav-contact){display:none}}
+
+  .hero{position:relative;isolation:isolate;overflow:hidden;border-bottom:1px solid var(--line)}
+  .hero-media{position:absolute;inset:0;z-index:-2}
+  .hero-media img{width:100%;height:100%;object-fit:cover;object-position:center 58%}
+  .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(3,12,6,.96) 0%,rgba(3,12,6,.88) 43%,rgba(3,12,6,.5) 78%,rgba(3,12,6,.55) 100%),linear-gradient(0deg,rgba(6,17,10,.96) 0%,transparent 42%),linear-gradient(180deg,rgba(6,17,10,.32),transparent 34%)}
+  .hero-in{min-height:min(820px,calc(100svh - 68px));display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(72px,11vw,132px) 0 54px}
+  .eyebrow{display:inline-flex;align-items:center;gap:10px;width:fit-content;color:var(--green-soft);font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+  .eyebrow::before{content:"";width:34px;height:2px;background:var(--green);box-shadow:0 0 14px rgba(57,255,120,.8)}
+  h1{margin:18px 0 0;font-size:clamp(64px,11.5vw,148px);line-height:.86;font-weight:900;letter-spacing:-.065em;text-transform:uppercase}
+  h1 .outline{display:block;color:transparent;-webkit-text-stroke:2px var(--green);text-shadow:0 0 34px rgba(57,255,120,.18)}
+  .role{margin:28px 0 0;font-size:clamp(25px,4vw,42px);line-height:1.08;font-weight:850;letter-spacing:-.035em;max-width:760px}
+  .role .slash{color:var(--acid);font-style:normal}
+  .lede{margin:20px 0 0;max-width:650px;color:#e8f6ea;font-size:clamp(17px,2.3vw,20px)}
+  .lede strong{color:#fff}
+  .cta-row{display:flex;flex-wrap:wrap;gap:13px;margin-top:32px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:13px 22px;border-radius:12px;border:1px solid var(--line-strong);background:rgba(8,25,13,.78);color:var(--ink);font:inherit;font-size:16px;font-weight:850;text-decoration:none;cursor:pointer;transition:transform .16s ease,background .16s ease,border-color .16s ease}
+  .btn svg{width:19px;height:19px;flex:none}
+  .btn:hover{transform:translateY(-2px);background:var(--panel-2);border-color:var(--green)}
+  .btn.solid{background:var(--green);border-color:var(--green);color:#031108;box-shadow:5px 5px 0 rgba(198,255,74,.9)}
+  .btn.solid:hover{background:var(--green-soft)}
+  .hero-meta{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin-top:52px;background:var(--line);border:1px solid var(--line)}
+  .hero-meta div{background:rgba(5,18,9,.82);padding:17px 19px;backdrop-filter:blur(10px)}
+  .hero-meta dt{color:var(--faint);font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+  .hero-meta dd{margin:3px 0 0;font-weight:850;font-size:17px}
+  @media (max-width:720px){
+    .hero-in{min-height:760px;padding-top:86px}
+    .hero-media img{object-position:38% center}
+    .hero::after{background:linear-gradient(0deg,rgba(6,17,10,.99) 4%,rgba(6,17,10,.93) 52%,rgba(6,17,10,.55) 100%)}
+    .hero-meta{grid-template-columns:1fr}
+    .hero-meta div{padding:13px 16px}
+    .cta-row .btn{flex:1 1 150px}
+  }
+
+  .ticker-wrap{overflow:hidden;padding:10px 0;margin:-10px 0}
+  .ticker{width:104%;margin-left:-2%;overflow:hidden;background:var(--green);color:#031108;transform:rotate(-1deg);border-block:2px solid #031108}
+  .ticker-track{display:flex;width:max-content;animation:ticker 28s linear infinite}
+  .ticker span{padding:11px 22px;font-size:15px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+  .ticker b{color:#176b35}
+  @keyframes ticker{to{transform:translateX(-50%)}}
+
+  section{padding:clamp(68px,9vw,112px) 0}
+  .sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,430px);gap:24px 56px;align-items:end;margin-bottom:42px}
+  .sec-head h2{margin:0;font-size:clamp(44px,7vw,78px);line-height:.95;font-weight:900;letter-spacing:-.055em;text-transform:uppercase}
+  .sec-head h2 span{color:var(--green)}
+  .sec-head p{margin:0;color:var(--muted);font-size:18px}
+  .sec-head p strong{color:var(--ink)}
+  @media (max-width:800px){.sec-head{grid-template-columns:1fr}}
+
+  .availability{padding-top:clamp(76px,9vw,116px)}
+  .week{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+  .day{position:relative;min-height:158px;padding:22px;background:linear-gradient(160deg,var(--panel-2),var(--bg-2));border:1px solid var(--line);border-radius:18px;overflow:hidden}
+  .day::after{content:attr(data-short);position:absolute;right:12px;bottom:-22px;color:rgba(157,255,184,.09);font-size:82px;line-height:1;font-weight:900;letter-spacing:-.08em}
+  .day .d{font-size:20px;font-weight:900;letter-spacing:-.02em}
+  .day .s{margin-top:38px;font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+  .day.open{border-color:rgba(57,255,120,.62);box-shadow:inset 0 4px 0 var(--green)}
+  .day.open .s{color:var(--green)}
+  .day.study{color:#cbd8cc;box-shadow:inset 0 4px 0 var(--amber)}
+  .day.study .s{color:var(--amber)}
+  @media (max-width:860px){.week{grid-template-columns:repeat(2,1fr)}.day:last-child{grid-column:span 2}}
+  @media (max-width:430px){.week{grid-template-columns:1fr}.day:last-child{grid-column:auto}.day{min-height:132px}.day .s{margin-top:24px}}
+
+  .work{background:linear-gradient(180deg,rgba(10,26,15,.85),rgba(6,17,10,0));border-top:1px solid var(--line)}
+  .tabs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:34px}
+  .tab{min-height:76px;padding:16px 22px;border-radius:16px;cursor:pointer;border:1px solid var(--line);background:rgba(13,32,19,.66);color:var(--ink);font:inherit;text-align:left;transition:transform .16s ease,background .16s ease,color .16s ease,border-color .16s ease}
+  .tab small{display:block;font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.75}
+  .tab strong{display:block;margin-top:2px;font-size:clamp(21px,3vw,30px);line-height:1.05;letter-spacing:-.03em}
+  .tab:hover{color:var(--ink);border-color:var(--line-strong);transform:translateY(-2px)}
+  .tab[aria-selected="true"]{background:var(--green);border-color:var(--green);color:#031108;box-shadow:6px 6px 0 rgba(198,255,74,.88)}
+  .panel[hidden]{display:none}
+  .panel-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(34px,6vw,72px);align-items:start}
+  @media (max-width:880px){.panel-grid{grid-template-columns:1fr}.tabs{grid-template-columns:1fr}}
+  figure{margin:0}
+  .visual{position:relative}
+  .visual img{width:100%;aspect-ratio:4/3.35;object-fit:cover;border-radius:20px;border:1px solid var(--line);box-shadow:var(--shadow)}
+  .visual::before{content:"";position:absolute;inset:16px -16px -16px 16px;z-index:-1;border:1px solid rgba(57,255,120,.42);border-radius:20px}
+  .visual figcaption{margin-top:16px;color:var(--faint);font-family:"IBM Plex Mono",monospace;font-size:13px;line-height:1.5}
+  .panel h3{margin:0;font-size:clamp(36px,5vw,56px);line-height:1;font-weight:900;letter-spacing:-.045em}
+  .panel .intro{margin:18px 0 28px;color:var(--muted);font-size:18px;max-width:62ch}
+  .panel .intro strong{color:var(--ink)}
+  .rows{list-style:none;margin:0 0 28px;padding:0;border-top:1px solid var(--line)}
+  .rows li{display:grid;grid-template-columns:48px 1fr auto;gap:16px;align-items:start;padding:19px 0;border-bottom:1px solid var(--line)}
+  .rows .num{color:var(--green);font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600;padding-top:4px}
+  .rows b{display:block;font-size:19px;line-height:1.3;letter-spacing:-.015em}
+  .rows span{color:var(--muted);font-size:15.5px}
+  .level{align-self:center;padding:6px 10px;border:1px solid rgba(255,184,77,.55);border-radius:999px;color:var(--amber);font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap}
+  .level.hands{border-color:rgba(57,255,120,.65);color:var(--green);background:rgba(57,255,120,.08)}
+  @media (max-width:560px){.rows li{grid-template-columns:38px 1fr}.level{grid-column:2;justify-self:start}}
+  .tools{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:0 0 30px;padding:0}
+  .tools li{padding:9px 13px;border:1px solid var(--line);border-radius:999px;background:rgba(57,255,120,.06);color:#dfffe7;font-weight:750;font-size:15px}
+  .tools li:nth-child(2){border-color:rgba(198,255,74,.45)}
+  .tools li:nth-child(3){border-color:rgba(255,184,77,.45)}
+
+  .project{margin-top:56px;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5vw,64px);padding:clamp(30px,5vw,54px);border:1px solid rgba(57,255,120,.5);border-radius:24px;background:#0a2111;box-shadow:var(--shadow)}
+  .project .tag{color:var(--green);font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+  .project h3{margin:12px 0 0;font-size:clamp(40px,6vw,64px);line-height:.95;font-weight:900;letter-spacing:-.05em;text-transform:uppercase}
+  .project h3 span{color:var(--green)}
+  .project p{margin:18px 0 0;color:#f4fff5;font-size:17.5px;max-width:56ch}
+  .project p strong{color:#ffffff}
+  .project .btn{margin-top:28px}
+  .project-features{list-style:none;margin:0;padding:0;border-top:1px solid var(--line);align-self:center}
+  .project-features li{display:grid;grid-template-columns:40px 1fr;gap:14px;padding:16px 0;border-bottom:1px solid var(--line);color:#f4fff5}
+  .project-features .num{color:#5cff8f;font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600;padding-top:3px}
+  .project-features b{display:block;font-size:17.5px;line-height:1.3}
+  .project-features span{color:#d6ead8;font-size:15px}
+  @media (max-width:880px){.project{grid-template-columns:1fr}}
+
+  .about{border-top:1px solid var(--line)}
+  .timeline{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+  .timeline li{display:grid;grid-template-columns:190px minmax(220px,.8fr) 1.2fr;gap:22px 38px;padding:30px 0;border-bottom:1px solid var(--line);align-items:start}
+  .when{color:var(--green);font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;padding-top:6px}
+  .timeline h3{margin:0;font-size:23px;line-height:1.25;letter-spacing:-.025em}
+  .timeline p{margin:0;color:var(--muted)}
+  .timeline p strong{color:var(--ink)}
+  @media (max-width:860px){.timeline li{grid-template-columns:1fr;gap:8px}.when{padding-top:0}}
+  .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:46px}
+  .fact{min-height:168px;padding:24px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(155deg,rgba(18,42,24,.96),rgba(8,22,12,.96))}
+  .fact:nth-child(1){box-shadow:inset 0 4px 0 var(--green)}
+  .fact:nth-child(2){box-shadow:inset 0 4px 0 var(--acid)}
+  .fact:nth-child(3){box-shadow:inset 0 4px 0 var(--amber)}
+  .fact:nth-child(4){box-shadow:inset 0 4px 0 var(--green-soft)}
+  .fact .k{color:var(--faint);font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+  .fact .v{margin-top:34px;font-size:23px;line-height:1.2;font-weight:900;letter-spacing:-.03em}
+  .fact .v small{display:block;margin-top:7px;color:var(--muted);font-size:14.5px;line-height:1.45;font-weight:600;letter-spacing:0}
+  @media (max-width:900px){.facts{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:500px){.facts{grid-template-columns:1fr}.fact{min-height:0}.fact .v{margin-top:22px}}
+
+  .contact{padding-bottom:clamp(76px,10vw,124px)}
+  .contact-card{position:relative;overflow:hidden;border:1px solid rgba(57,255,120,.5);border-radius:28px;padding:clamp(38px,7vw,76px);background:radial-gradient(circle at 92% 0%,rgba(198,255,74,.07),transparent 24rem),linear-gradient(135deg,#0c2a15,#05130a 68%);box-shadow:var(--shadow)}
+  .contact-card::after{content:"</>";position:absolute;right:26px;bottom:-42px;color:rgba(57,255,120,.1);font-size:170px;line-height:1;font-weight:900;letter-spacing:-.12em;pointer-events:none}
+  .contact h2{position:relative;z-index:1;margin:0;max-width:800px;font-size:clamp(54px,9vw,104px);line-height:.92;font-weight:900;letter-spacing:-.06em;text-transform:uppercase}
+  .contact h2 span{color:var(--green)}
+  .contact p{position:relative;z-index:1;margin:24px 0 34px;max-width:680px;color:#e4f3e5;font-size:19px}
+  .contact p strong{color:#fff}
+  .mail-line{position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+  .addr{flex:1 1 280px;padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:rgba(3,14,7,.62);font-size:clamp(17px,3.5vw,22px);font-weight:900;letter-spacing:-.02em;word-break:break-all}
+  .copy-note{min-height:1.6em;margin-top:14px;color:var(--green-soft);font-weight:750;position:relative;z-index:1}
+  .elsewhere{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:13px;margin-top:18px}
+
+
+  .gallery{border-top:1px solid var(--line)}
+  .photo-filters{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 26px}
+  .filter-btn{min-height:48px;padding:11px 20px;border-radius:999px;border:1px solid var(--line-strong);background:#0a2111;color:#eaffef;font:inherit;font-size:16px;font-weight:800;cursor:pointer;transition:background .16s ease,color .16s ease,transform .16s ease}
+  .filter-btn:hover{transform:translateY(-2px);border-color:var(--green)}
+  .filter-btn[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#031108;box-shadow:4px 4px 0 rgba(198,255,74,.85)}
+  .filter-btn .count{font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600;opacity:.75;margin-left:6px}
+  .photo[hidden]{display:none}
+  .photo-grid{columns:3;column-gap:14px}
+  .photo{display:block;width:100%;margin:0 0 14px;padding:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#0a2111;cursor:zoom-in;break-inside:avoid;transition:border-color .16s ease,transform .16s ease}
+  .photo:hover,.photo:focus-visible{border-color:var(--green);transform:translateY(-2px)}
+  .photo img{width:100%;height:auto}
+  .photo .caption{display:block;padding:10px 14px;color:#eaffef;font-size:14px;font-weight:650;text-align:left;background:#07230f}
+  @media (max-width:860px){.photo-grid{columns:2}}
+  @media (max-width:430px){.photo-grid{column-gap:10px}.photo{margin-bottom:10px;border-radius:12px}.photo .caption{display:block;padding:8px 10px;font-size:13px}}
+  .lightbox{position:fixed;inset:0;z-index:80;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(2,8,4,.94)}
+  .lightbox.open{display:flex}
+  .lightbox figure{margin:0;max-width:min(1000px,100%);max-height:100%;display:flex;flex-direction:column;align-items:center;gap:12px}
+  .lightbox img{max-width:100%;max-height:calc(100svh - 130px);width:auto;height:auto;border-radius:14px;border:1px solid var(--line-strong);object-fit:contain}
+  .lightbox figcaption{color:#f4fff5;font-size:16px;font-weight:700;text-align:center}
+  .lb-btn{position:absolute;display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;border:1px solid var(--line-strong);background:#0a2111;color:var(--ink);font-size:26px;line-height:1;cursor:pointer}
+  .lb-btn:hover{background:var(--panel-2);border-color:var(--green)}
+  .lb-close{top:16px;right:16px}
+  .lb-prev{left:14px;top:50%;transform:translateY(-50%)}
+  .lb-next{right:14px;top:50%;transform:translateY(-50%)}
+  @media (max-width:560px){.lb-prev{left:6px}.lb-next{right:6px}.lb-btn{width:46px;height:46px}}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 42px;color:var(--faint);font-size:15px}
+  .foot-in{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center}
+  .foot-in .who{color:var(--ink);font-weight:900;letter-spacing:-.02em;text-transform:uppercase}
+  .foot-in a{color:var(--muted);text-decoration:none;font-weight:750;padding:8px 0;min-height:40px;display:inline-flex;align-items:center}
+  .foot-in a:hover{color:var(--green)}
+  :focus-visible{outline:3px solid var(--acid);outline-offset:3px}
+
+  /* Solid dark ground everywhere below the hero, with near-white text,
+     so no section can ever sit as pale letters on a white background. */
+  html{background:#030d06}
+  body{background-color:#030d06}
+  .hero{background-color:#041009}
+  main,main section,footer{background-color:#041009}
+  .availability,.work,.about,.contact{background:#041009}
+  .day,.tab,.fact,.btn,.project{background:#0a2111}
+  .btn.solid,.tab[aria-selected="true"]{background:var(--green)}
+  .contact-card{background:#07230f}
+  .addr{background:#021006;color:#ffffff}
+  .sec-head p,.panel .intro,.rows span,.timeline p,
+  .fact .v small,.contact p{color:#f4fff5}
+  .visual figcaption,.fact .k,.hero-meta dt{color:#c9f5d2}
+  .when,.rows .num{color:#5cff8f}
+  footer{color:#eaffef;font-size:16px}
+  .foot-in a{color:#eaffef}
+</style>
+</head>
+<body>
+
+<nav aria-label="Page">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top">Miroslav<span>//</span></a>
+    <a class="nav-link" href="#work">Work</a>
+    <a class="nav-link" href="#photos">Photos</a>
+    <a class="nav-link" href="#background">About</a>
+    <a class="nav-link" href="#availability">Availability</a>
+    <a class="nav-link nav-contact" href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-media" aria-hidden="true"><img data-img="204064d5ef98cc01" alt=""></div>
+  <div class="wrap hero-in">
+    <span class="eyebrow">Maidstone, Kent</span>
+    <h1>Miroslav <span class="outline">Minkov</span></h1>
+    <p class="role">Photographer. Software student. Good with computers.</p>
+    <p class="lede">I am 35 and I live in Maidstone. I photograph school events, sport and families around Kent. I also study Software Engineering at Regent College London, and I can fix computers, run cables and install CCTV. <strong>I am a beginner in photography and coding. Challenges pull me in. I do not give up easily, and I aim for perfection in what I make.</strong></p>
+    <div class="cta-row">
+      <a class="btn solid" href="https://www.behance.net/gallery/247179695/My-Photo" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+        See my photos
+      </a>
+      <a class="btn" href="https://github.com/mir071191-netizen" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        GitHub
+      </a>
+      <a class="btn" href="mailto:mir071191@gmail.com">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+        Email me
+      </a>
+    </div>
+    <dl class="hero-meta">
+      <div><dt>Based in</dt><dd>Maidstone, Kent</dd></div>
+      <div><dt>Free days</dt><dd>Mon, Thu, Fri</dd></div>
+      <div><dt>Hours</dt><dd>10 to 20 a week</dd></div>
+    </dl>
+  </div>
+</header>
+
+<div class="ticker-wrap" aria-hidden="true">
+  <div class="ticker">
+    <div class="ticker-track">
+      <span>Photography <b>✦</b></span><span>Software <b>✦</b></span><span>PC repair <b>✦</b></span><span>CCTV and cabling <b>✦</b></span><span>Green is my colour <b>✦</b></span>
+      <span>Photography <b>✦</b></span><span>Software <b>✦</b></span><span>PC repair <b>✦</b></span><span>CCTV and cabling <b>✦</b></span><span>Green is my colour <b>✦</b></span>
+    </div>
+  </div>
+</div>
+
+<main>
+<section class="availability" id="availability">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>My <span>week</span></h2>
+      <p>I am at college on Tuesdays and Wednesdays. Monday, Thursday and Friday are free. <strong>I can work 10 to 20 hours a week.</strong></p>
+    </div>
+    <div class="week" role="list" aria-label="Weekly availability">
+      <div class="day open" data-short="Mo" role="listitem"><div class="d">Monday</div><div class="s">Free</div></div>
+      <div class="day study" data-short="Tu" role="listitem"><div class="d">Tuesday</div><div class="s">College</div></div>
+      <div class="day study" data-short="We" role="listitem"><div class="d">Wednesday</div><div class="s">College</div></div>
+      <div class="day open" data-short="Th" role="listitem"><div class="d">Thursday</div><div class="s">Free</div></div>
+      <div class="day open" data-short="Fr" role="listitem"><div class="d">Friday</div><div class="s">Free</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>What <span>I do</span></h2>
+      <p>Two things take up most of my time: my camera and my computer. <strong>This is where I am with each one.</strong></p>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="Choose photography or software">
+      <button class="tab" role="tab" id="tab-photo" aria-selected="true" aria-controls="panel-photo"><small>01 · Camera</small><strong>Photography</strong></button>
+      <button class="tab" role="tab" id="tab-software" aria-selected="false" aria-controls="panel-software" tabindex="-1"><small>02 · Computers</small><strong>Software and PC repair</strong></button>
+    </div>
+
+    <div class="panel" role="tabpanel" id="panel-photo" aria-labelledby="tab-photo">
+      <div class="panel-grid">
+        <figure class="visual">
+          <img data-img="5b5a308109efa263" alt="Illustration of a camera filming a school stage performance, with framed family, architecture and landscape images">
+          <figcaption>This picture is an illustration. My real photos are in the gallery below and on Behance.</figcaption>
+        </figure>
+        <div>
+          <h3>I shoot what<br>I enjoy.</h3>
+          <p class="intro">I started photography recently and I take it seriously. Most of my shoots are local. <strong>These are the jobs I do most often.</strong></p>
+          <ul class="rows">
+            <li><span class="num">01</span><div><b>School events</b><span>Concerts, assemblies, leavers days and celebrations.</span></div></li>
+            <li><span class="num">02</span><div><b>Sport</b><span>School matches and local games. Fast action suits me.</span></div></li>
+            <li><span class="num">03</span><div><b>Families and children</b><span>Natural portraits. No stiff posing and no forced smiles.</span></div></li>
+            <li><span class="num">04</span><div><b>Buildings and nature</b><span>Streets and buildings in town, plus the Kent countryside.</span></div></li>
+          </ul>
+          <ul class="tools" aria-label="Photography tools">
+            <li>Canon camera</li><li>Lightroom</li><li>Photoshop</li>
+          </ul>
+          <a class="btn solid" href="https://www.behance.net/gallery/247179695/My-Photo" target="_blank" rel="noopener">See my photos on Behance
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="panel-software" aria-labelledby="tab-software" hidden>
+      <div class="panel-grid">
+        <figure class="visual">
+          <img data-img="19d05d42b7eeb9f3" alt="Illustration of a workbench with a laptop showing code, an opened desktop PC, Ethernet equipment and repair tools">
+          <figcaption>This picture is an illustration. My code is on GitHub.</figcaption>
+        </figure>
+        <div>
+          <h3>I study code.<br>I fix hardware.</h3>
+          <p class="intro">I am studying Software Engineering, so my coding is still at student level. <strong>The practical side is stronger.</strong> I have real experience with cables, cameras and broken PCs.</p>
+          <ul class="rows">
+            <li><span class="num">01</span><div><b>Python</b><span>I use it for college projects.</span></div><span class="level">College work</span></li>
+            <li><span class="num">02</span><div><b>C#</b><span>I know the basics and I am building on them.</span></div><span class="level">Basics</span></li>
+            <li><span class="num">03</span><div><b>MySQL and DBeaver</b><span>I write queries and build small databases for coursework.</span></div><span class="level">Coursework</span></li>
+            <li><span class="num">04</span><div><b>Cisco Packet Tracer</b><span>I build test networks and check they work.</span></div><span class="level">Coursework</span></li>
+            <li><span class="num">05</span><div><b>CCTV and Ethernet</b><span>I run Cat5e and Cat6 cable and fit cameras.</span></div><span class="level hands">Confident</span></li>
+            <li><span class="num">06</span><div><b>PC repair</b><span>I find faults, swap parts and get machines running again.</span></div><span class="level hands">Confident</span></li>
+          </ul>
+          <a class="btn solid" href="https://github.com/mir071191-netizen" target="_blank" rel="noopener">View my GitHub
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <article class="project" aria-labelledby="home-track-title">
+      <div>
+        <span class="tag">My project · C# console app</span>
+        <h3 id="home-track-title">Home <span>Track</span></h3>
+        <p>I built Home Track while learning C#. It scans my home network and shows which devices are connected, so I can see what is on my Wi-Fi and keep an eye on it.</p>
+        <p><strong>It is a beginner project and I am still improving it.</strong> It taught me a lot about C#, networking and how devices talk to each other.</p>
+        <a class="btn solid" href="https://github.com/mir071191-netizen/My-First-CSharp-Project/tree/main/Home_Track" target="_blank" rel="noopener">See Home Track on GitHub
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+        </a>
+      </div>
+      <ul class="project-features">
+        <li><span class="num">01</span><div><b>Network scan</b><span>Finds the devices connected to the home network.</span></div></li>
+        <li><span class="num">02</span><div><b>Device tracking</b><span>Keeps a record of devices and their history.</span></div></li>
+        <li><span class="num">03</span><div><b>Brand from MAC address</b><span>Works out the maker of a device from its MAC address.</span></div></li>
+        <li><span class="num">04</span><div><b>Live monitoring</b><span>Watches the network and spots devices joining or leaving.</span></div></li>
+        <li><span class="num">05</span><div><b>Speed tests</b><span>Checks how fast the connection is.</span></div></li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+
+<section class="gallery" id="photos">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>My <span>photos</span></h2>
+      <p>These are my own photos: the <strong>Remembrance parade in Maidstone</strong>, <strong>flowers, insects, ladybirds, fungus, a robin, flamingos and a cheetah</strong>, <strong>portraits at the playground, in the park and on the beach</strong>, <strong>school grounds in the sun</strong>, <strong>London</strong>, and <strong>the seaside: waves, gulls, boats, the harbour and the lighthouse</strong>, and <strong>a grey Mercedes-AMG</strong>. Tap a photo to see it bigger.</p>
+    </div>
+    <div class="photo-filters" role="group" aria-label="Filter photos">
+      <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All photos<span class="count">105</span></button>
+      <button class="filter-btn" type="button" data-filter="parade" aria-pressed="false">Parade<span class="count">16</span></button>
+      <button class="filter-btn" type="button" data-filter="nature" aria-pressed="false">Nature<span class="count">44</span></button>
+      <button class="filter-btn" type="button" data-filter="people" aria-pressed="false">People<span class="count">10</span></button>
+      <button class="filter-btn" type="button" data-filter="school" aria-pressed="false">School<span class="count">16</span></button>
+      <button class="filter-btn" type="button" data-filter="london" aria-pressed="false">London<span class="count">2</span></button>
+      <button class="filter-btn" type="button" data-filter="seaside" aria-pressed="false">Seaside<span class="count">15</span></button>
+      <button class="filter-btn" type="button" data-filter="cars" aria-pressed="false">Cars<span class="count">2</span></button>
+    </div>
+    <div class="photo-grid">
+      <button class="photo" type="button" data-cat="parade" data-caption="Soldiers marching past"><img data-img="c8f6f14282072410" alt="Soldiers in dress uniform marching at the Remembrance parade in Maidstone" loading="lazy" decoding="async"><span class="caption">Soldiers marching past</span></button>
+      <button class="photo" type="button" data-cat="parade" data-caption="Officer on parade"><img data-img="65fe773f9e70f5a9" alt="An officer in dress uniform marching at the Remembrance parade in Maidstone" loading="lazy" decoding="async"><span class="caption">Officer on parade</span></button>
+      <button class="photo" type="button" data-cat="parade" data-caption="Gurkha soldiers"><img data-img="20ec859dd759ac52" alt="Gurkha soldiers in slouch hats at the Remembrance parade in Maidstone" loading="lazy" decoding="async"><span class="caption">Gurkha soldiers</span></button>
+      <button class="photo" type="button" data-cat="parade" data-caption="Standing in line"><img data-img="9c4a955d2a94e31a" alt="Soldiers standing in line at the Remembrance parade in Maidstone" loading="lazy" decoding="async"><span class="caption">Standing in line</span></button>
+      <button class="photo" type="button" data-cat="parade" data-caption="The Mayor and the crowd"><img data-img="ede7332e31f4afbe" alt="The Mayor of Maidstone in red ceremonial robes with the crowd at the Remembrance parade" loading="lazy" decoding="async"><span class="caption">The Mayor and the crowd</span></button>
+      <button class="photo" type="button" data-cat="parade" data-caption="The Mayor with officials"><img data-img="3958298a61ac32e1" alt="The Mayor of Maidstone in red robes talking with officials at the Remembrance parade" loading="lazy" decoding="async"><span class="caption">The Mayor with officials</span></button>
+      <button class="photo" type="button" data-cat="parade" data-caption="Greeting people"><img data-img="540faa1dcde67069" alt="The Mayor of Maidstone greeting people at the Remembrance parade" loading="lazy" decoding="async"><span class="caption">Greeting people</span></button>
+      <button class="photo" type="button" data-cat="parade" data-caption="Poppies on parade"><img data-img="aa5e82bd391cf5bb" alt="Soldiers wearing poppies standing at the Remembrance parade in Maidstone" loading="lazy" decoding="async"><span class="caption">Poppies on parade</span></button>
+      <button class="photo" type="button" data-cat="parade" data-caption="Marching in step"><img data-img="357442ca9aca109d" alt="Soldiers marching in step at the Remembrance parade in Maidstone" loading="lazy" decoding="async"><span class="caption">Marching in step</span></button>
+      <button class="photo" type="button" data-cat="parade" data-caption="Medals on parade"><img data-img="db2a1a39d084799a" alt="Soldiers with medals marching at the Remembrance parade in Maidstone" loading="lazy" decoding="async"><span class="caption">Medals on parade</span></button>
+      <button class="photo" type="button" data-cat="parade" data-caption="Cadets marching"><img data-img="1c6dad8d962fd330" alt="Cadets in camouflage marching at the Remembrance parade in Maidstone" loading="lazy" decoding="async"><span class="caption">Cadets marching</span></button>
+      <button class="photo" type="button" data-cat="parade" data-caption="The salute"><img data-img="2406987a2b68a7f3" alt="An RAF officer saluting as he marches at the Remembrance parade in Maidstone" loading="lazy" decoding="async"><span class="caption">The salute</span></button>
+      <button class="photo" type="button" data-cat="parade" data-caption="Standard bearer"><img data-img="f145ec7a119288e6" alt="A standard bearer holding a flag pole at the Remembrance parade in Maidstone" loading="lazy" decoding="async"><span class="caption">Standard bearer</span></button>
+      <button class="photo" type="button" data-cat="parade" data-caption="A veteran and his medals"><img data-img="a5928052fd01d59a" alt="A veteran in a bowler hat wearing his medals at the Remembrance parade in Maidstone" loading="lazy" decoding="async"><span class="caption">A veteran and his medals</span></button>
+      <button class="photo" type="button" data-cat="parade" data-caption="Police and fire officers"><img data-img="90980b5f5ecd0841" alt="Police and fire officers talking at the Remembrance parade in Maidstone" loading="lazy" decoding="async"><span class="caption">Police and fire officers</span></button>
+      <button class="photo" type="button" data-cat="parade" data-caption="The Mayor in red robes"><img data-img="470e54f0d85b4cb4" alt="The Mayor of Maidstone in red robes seen from behind at the Remembrance parade" loading="lazy" decoding="async"><span class="caption">The Mayor in red robes</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Marigold in orange and red"><img data-img="bd5235f5609c902e" alt="Close-up of an orange and red marigold flower with dark green leaves" loading="lazy" decoding="async"><span class="caption">Marigold in orange and red</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Red begonias"><img data-img="ad9581dfd8ce0d50" alt="Close-up of red begonia flowers with yellow centres" loading="lazy" decoding="async"><span class="caption">Red begonias</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Begonias in red, pink and white"><img data-img="af52cae38634440f" alt="Red, pink and white begonia flowers with yellow centres in soft light" loading="lazy" decoding="async"><span class="caption">Begonias in red, pink and white</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Purple lobelia"><img data-img="571be8b8dc13ed68" alt="Purple lobelia flowers on thin green stems, close up" loading="lazy" decoding="async"><span class="caption">Purple lobelia</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Fluffy seed head"><img data-img="f45f51a1f96e44e2" alt="Extreme close-up of a fluffy white seed head against green" loading="lazy" decoding="async"><span class="caption">Fluffy seed head</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Aphids on a stem"><img data-img="4bbf0cec60f9e8be" alt="Macro photo of small red and brown aphids clustered on a green stem" loading="lazy" decoding="async"><span class="caption">Aphids on a stem</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Hoverfly on a leaf"><img data-img="283442a529e13795" alt="Macro photo of a yellow and black hoverfly standing on a green leaf" loading="lazy" decoding="async"><span class="caption">Hoverfly on a leaf</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Fly with red eyes"><img data-img="fab898498c6b58ef" alt="Macro photo of a small fly with large red eyes on a green leaf" loading="lazy" decoding="async"><span class="caption">Fly with red eyes</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Small fly on grass"><img data-img="bbd26aa7e3f1dfb7" alt="A tiny dark fly standing on the tip of a blade of grass" loading="lazy" decoding="async"><span class="caption">Small fly on grass</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Spider on a leaf"><img data-img="a70b469d9d433c4e" alt="A pale brown spider with long legs on a green leaf, seen from above" loading="lazy" decoding="async"><span class="caption">Spider on a leaf</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Spider up close"><img data-img="1d9a1176ee5de850" alt="Macro photo of a pale brown spider with long banded legs against green" loading="lazy" decoding="async"><span class="caption">Spider up close</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Robin on the fence"><img data-img="48b5f2a6ba1cfa72" alt="A robin with an orange breast perched on a wooden fence among green leaves" loading="lazy" decoding="async"><span class="caption">Robin on the fence</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Robin among the leaves"><img data-img="6e99dfc05cdfede8" alt="A robin with an orange breast on a wooden fence, looking to the side" loading="lazy" decoding="async"><span class="caption">Robin among the leaves</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Red stamens up close"><img data-img="756df80829b548b2" alt="Macro photo of the red stamens in the centre of a flower against dark green" loading="lazy" decoding="async"><span class="caption">Red stamens up close</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Red beetle on a leaf"><img data-img="6ece8a758834c078" alt="A small shiny red beetle clinging to the edge of a green leaf" loading="lazy" decoding="async"><span class="caption">Red beetle on a leaf</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Orange petals"><img data-img="6d365ee6228a92f7" alt="Macro photo of orange flower petals opening against dark green" loading="lazy" decoding="async"><span class="caption">Orange petals</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Yellow petals up close"><img data-img="f021d5e960147f39" alt="Extreme close-up of soft yellow and cream flower petals" loading="lazy" decoding="async"><span class="caption">Yellow petals up close</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Wooden fence in sunlight"><img data-img="efe42658e9dd84f7" alt="Sunlit wooden fence palings receding into soft green background" loading="lazy" decoding="async"><span class="caption">Wooden fence in sunlight</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Pink geraniums"><img data-img="4247c26765115af8" alt="Close-up of bright pink geranium flowers with white centres, softly blurred petals around them" loading="lazy" decoding="async"><span class="caption">Pink geraniums</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Purple evening sky"><img data-img="419f17dce4f7a9c2" alt="Purple and pink evening clouds over rooftops, chimneys and a green hedge" loading="lazy" decoding="async"><span class="caption">Purple evening sky</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Geraniums in bloom"><img data-img="f7a435db68023087" alt="A cluster of pink geranium flowers with white centres and green buds" loading="lazy" decoding="async"><span class="caption">Geraniums in bloom</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Yellow marigolds at dusk"><img data-img="73710d7dbe7b80a9" alt="Golden yellow marigold flowers glowing against dark blue-green leaves at dusk" loading="lazy" decoding="async"><span class="caption">Yellow marigolds at dusk</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Red and purple, close up"><img data-img="6db669e698fdc50e" alt="Creative close-up of red and purple flowers with deep blue leaves" loading="lazy" decoding="async"><span class="caption">Red and purple, close up</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Glass hummingbird"><img data-img="764b746ecc9d0363" alt="A colourful stained-glass hummingbird ornament in blue, green and orange hanging against a pale blue background" loading="lazy" decoding="async"><span class="caption">Glass hummingbird</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Lost golf ball"><img data-img="db606b7539689274" alt="A worn white golf ball half-hidden in grass and leaves" loading="lazy" decoding="async"><span class="caption">Lost golf ball</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Yellow flower, red stripes"><img data-img="39502c7d50a0a841" alt="Close-up of a bright yellow flower with dark red stripes on its petals" loading="lazy" decoding="async"><span class="caption">Yellow flower, red stripes</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Pelican resting"><img data-img="28a95abd7d43c9ff" alt="A white pelican resting in grass with its head tucked over its wing, looking at the camera" loading="lazy" decoding="async"><span class="caption">Pelican resting</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Flamingos in the water"><img data-img="1f729685dd99334e" alt="Pink flamingos standing in green water, one balanced on one leg in front" loading="lazy" decoding="async"><span class="caption">Flamingos in the water</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Flamingos wading"><img data-img="06dc36fe34e39bed" alt="Three pink flamingos wading in dark water with ruffled feathers" loading="lazy" decoding="async"><span class="caption">Flamingos wading</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Cheetah up close"><img data-img="d5f49bb4c070685d" alt="Extreme close-up of a cheetah's spotted face and amber eye in profile" loading="lazy" decoding="async"><span class="caption">Cheetah up close</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Duck among the leaves"><img data-img="04d9c7385bd69266" alt="Close-up of a brown mallard duck resting among golden autumn leaves, looking back over its wing" loading="lazy" decoding="async"><span class="caption">Duck among the leaves</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Orange flower, dark stripes"><img data-img="25a7f195cfe811ce" alt="Close-up of an orange gazania flower with dark stripes on its petals against green leaves" loading="lazy" decoding="async"><span class="caption">Orange flower, dark stripes</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Squirrel up close"><img data-img="7b2b4bb90aaa5667" alt="A grey squirrel on the woodland floor looking straight at the camera, tail raised" loading="lazy" decoding="async"><span class="caption">Squirrel up close</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Coot in the shade"><img data-img="9d9229f8d61a4508" alt="A black coot with a white shield on its forehead standing on leaf litter by the water, framed by green leaves" loading="lazy" decoding="async"><span class="caption">Coot in the shade</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Cormorant drying its wings"><img data-img="c0068498622d44a9" alt="A cormorant beside a log at the water's edge with one wing spread to dry, yellow patch at the base of its beak" loading="lazy" decoding="async"><span class="caption">Cormorant drying its wings</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Duck on the water"><img data-img="7413e55a1fdd580c" alt="A brown mallard duck swimming towards the camera on bright blue rippled water" loading="lazy" decoding="async"><span class="caption">Duck on the water</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Orange dahlias"><img data-img="7c96b022a3326801" alt="Three large orange and yellow dahlia flowers in full bloom against dark leaves" loading="lazy" decoding="async"><span class="caption">Orange dahlias</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Sun through the clouds"><img data-img="0c0dc85b570adbf4" alt="The sun bursting in a pink starburst from behind dark clouds in a deep teal sky" loading="lazy" decoding="async"><span class="caption">Sun through the clouds</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Basketball in the grass"><img data-img="1ab34f916e644a5d" alt="Close-up of a bright orange basketball resting in sunlit green grass" loading="lazy" decoding="async"><span class="caption">Basketball in the grass</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Magpie on the fence"><img data-img="b975a0d3710a351c" alt="A black and white magpie with blue wing feathers perched on a wooden fence against a warm blurred background" loading="lazy" decoding="async"><span class="caption">Magpie on the fence</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Pale wildflowers"><img data-img="57a094c8c047c757" alt="Close-up of a cluster of pale lilac four-petalled wildflowers with green centres against soft green" loading="lazy" decoding="async"><span class="caption">Pale wildflowers</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Bracket fungus"><img data-img="54429db46cccfa65" alt="Layers of brown and cream bracket fungus growing over each other, with a green ivy leaf in front" loading="lazy" decoding="async"><span class="caption">Bracket fungus</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Ladybird on a leaf"><img data-img="f05ff21c958f9975" alt="A red ladybird with black spots resting on a dark green bramble leaf" loading="lazy" decoding="async"><span class="caption">Ladybird on a leaf</span></button>
+      <button class="photo" type="button" data-cat="nature" data-caption="Ladybird on my arm"><img data-img="09c8316ca84b4bb6" alt="A small red ladybird walking along a sunlit arm, seen from the front" loading="lazy" decoding="async"><span class="caption">Ladybird on my arm</span></button>
+      <button class="photo" type="button" data-cat="people" data-caption="On the swing"><img data-img="1d87e86c9e02b83a" alt="Black and white photo of a young girl on a playground swing, feet towards the camera, trees behind her" loading="lazy" decoding="async"><span class="caption">On the swing</span></button>
+      <button class="photo" type="button" data-cat="people" data-caption="Make today beautiful"><img data-img="80dc243bcbc6051e" alt="Black and white photo of a young girl on a playground swing looking to the side, wearing a T-shirt that says Make today beautiful" loading="lazy" decoding="async"><span class="caption">Make today beautiful</span></button>
+      <button class="photo" type="button" data-cat="people" data-caption="At the top of the slide"><img data-img="6d9e377c622fda0c" alt="Black and white photo of a boy with glasses sitting at the top of a playground slide, looking down" loading="lazy" decoding="async"><span class="caption">At the top of the slide</span></button>
+      <button class="photo" type="button" data-cat="people" data-caption="Chasing the goose"><img data-img="1d09142e9a97eb33" alt="A young girl in a pink top and peach skirt walking across sunny park grass towards a grey goose flapping its wings" loading="lazy" decoding="async"><span class="caption">Chasing the goose</span></button>
+      <button class="photo" type="button" data-cat="people" data-caption="In the park"><img data-img="49e0b4ab96017588" alt="A young girl in a pink top with a narwhal print and a peach skirt walking through a sunny park, seen in profile" loading="lazy" decoding="async"><span class="caption">In the park</span></button>
+      <button class="photo" type="button" data-cat="people" data-caption="Sand through her fingers"><img data-img="6992fd415e314032" alt="A woman with pink-tipped hair in a turquoise dress sitting on a sand dune, letting sand run through her fingers" loading="lazy" decoding="async"><span class="caption">Sand through her fingers</span></button>
+      <button class="photo" type="button" data-cat="people" data-caption="On the dunes"><img data-img="23b72add530d79b4" alt="A woman with pink-tipped hair in a turquoise dress sitting on sand dunes with dune grass behind her, pouring sand from her hand" loading="lazy" decoding="async"><span class="caption">On the dunes</span></button>
+      <button class="photo" type="button" data-cat="people" data-caption="Pouring sand"><img data-img="9ebb8c5538bafe8b" alt="A young girl in a yellow dress sitting on a sand dune, pouring sand from both hands" loading="lazy" decoding="async"><span class="caption">Pouring sand</span></button>
+      <button class="photo" type="button" data-cat="people" data-caption="Running to the sea"><img data-img="62fb9443ffc132ff" alt="Two children running barefoot across a wide sandy beach towards the sea, carrying their shoes" loading="lazy" decoding="async"><span class="caption">Running to the sea</span></button>
+      <button class="photo" type="button" data-cat="people" data-caption="Peeking round the post"><img data-img="621ee9ef345a4720" alt="A young girl in a patterned dress peeking round a black seafront post, beach and sea behind her" loading="lazy" decoding="async"><span class="caption">Peeking round the post</span></button>
+      <button class="photo" type="button" data-cat="school" data-caption="Sports court in the sun"><img data-img="bbd076f05dab3d96" alt="Empty school sports court with small goals, seen from above in low sunlight" loading="lazy" decoding="async"><span class="caption">Sports court in the sun</span></button>
+      <button class="photo" type="button" data-cat="school" data-caption="Picnic table and friendship bench"><img data-img="e5d618acc0729976" alt="A picnic table and a wooden friendship bench against a slatted fence in sunlight" loading="lazy" decoding="async"><span class="caption">Picnic table and friendship bench</span></button>
+      <button class="photo" type="button" data-cat="school" data-caption="The friendship bench"><img data-img="ef90e22b4217ec6e" alt="Wooden bench with Friendship Bench painted in colourful letters" loading="lazy" decoding="async"><span class="caption">The friendship bench</span></button>
+      <button class="photo" type="button" data-cat="school" data-caption="Friendship bench, up close"><img data-img="6459eed024d3436a" alt="Close-up of the colourful Friendship Bench letters on weathered wood" loading="lazy" decoding="async"><span class="caption">Friendship bench, up close</span></button>
+      <button class="photo" type="button" data-cat="school" data-caption="Wooden trim trail"><img data-img="965696f833cc1ee7" alt="Wooden balance beams and stepping posts along a school fence under trees" loading="lazy" decoding="async"><span class="caption">Wooden trim trail</span></button>
+      <button class="photo" type="button" data-cat="school" data-caption="Clouds painted on the wall"><img data-img="9d3b099bc3ce18ca" alt="School building with a balcony, painted clouds and trees on the wall, and curved benches in the playground" loading="lazy" decoding="async"><span class="caption">Clouds painted on the wall</span></button>
+      <button class="photo" type="button" data-cat="school" data-caption="Colourful wellies"><img data-img="c83342631474410f" alt="Rows of colourful children's wellington boots upside down on a blue rack" loading="lazy" decoding="async"><span class="caption">Colourful wellies</span></button>
+      <button class="photo" type="button" data-cat="school" data-caption="Dinosaur play tray"><img data-img="a59297bbe6dd530e" alt="A large green toy T-rex roaring over smaller toy dinosaurs and wood slices in a play tray" loading="lazy" decoding="async"><span class="caption">Dinosaur play tray</span></button>
+      <button class="photo" type="button" data-cat="school" data-caption="Phonics stars on the fence"><img data-img="dad809a22ec69ccd" alt="White star cards with phonics sounds like ch, sh and qu hanging on a school fence" loading="lazy" decoding="async"><span class="caption">Phonics stars on the fence</span></button>
+      <button class="photo" type="button" data-cat="school" data-caption="Water words"><img data-img="1203615fb3f4a8db" alt="Blue droplet cards on a wall with water words: floating, drop, river, sea, puddle, boiling, splash and wet" loading="lazy" decoding="async"><span class="caption">Water words</span></button>
+      <button class="photo" type="button" data-cat="school" data-caption="The blue slide"><img data-img="8ecbc58c7a6dfabc" alt="Wooden climbing towers with pink roofs and a bright blue slide in a school playground" loading="lazy" decoding="async"><span class="caption">The blue slide</span></button>
+      <button class="photo" type="button" data-cat="school" data-caption="Tyre swings and climbing net"><img data-img="bf65d52dd45293ca" alt="Wooden climbing frame with tyre swings and a green rope net in low sunlight" loading="lazy" decoding="async"><span class="caption">Tyre swings and climbing net</span></button>
+      <button class="photo" type="button" data-cat="school" data-caption="Bunting over the entrance"><img data-img="bf13a9974ae89d93" alt="School entrance with a wooden canopy, checked bunting, hanging baskets and planters under a blue sky" loading="lazy" decoding="async"><span class="caption">Bunting over the entrance</span></button>
+      <button class="photo" type="button" data-cat="school" data-caption="The front entrance"><img data-img="da3f9d7e2d90fa76" alt="School front entrance with canopy and planters, a tall cross window and a soldier silhouette on the wall" loading="lazy" decoding="async"><span class="caption">The front entrance</span></button>
+      <button class="photo" type="button" data-cat="school" data-caption="Ramp in the afternoon sun"><img data-img="046e729031e0e4cc" alt="A long ramp with blue railings beside a school building in warm afternoon light" loading="lazy" decoding="async"><span class="caption">Ramp in the afternoon sun</span></button>
+      <button class="photo" type="button" data-cat="school" data-caption="Solar panels on the roof"><img data-img="add675b97d90e08a" alt="School building with solar panels on the roof, a tall cross window and colourful fences in front" loading="lazy" decoding="async"><span class="caption">Solar panels on the roof</span></button>
+      <button class="photo" type="button" data-cat="london" data-caption="The London Eye"><img data-img="63b705224fa0c845" alt="The top of the London Eye rising above rooftops and flags against a clear blue sky" loading="lazy" decoding="async"><span class="caption">The London Eye</span></button>
+      <button class="photo" type="button" data-cat="london" data-caption="Mounted police"><img data-img="0e4da13a6588838d" alt="Two Metropolitan Police officers in high-visibility vests on horseback in a London street" loading="lazy" decoding="async"><span class="caption">Mounted police</span></button>
+      <button class="photo" type="button" data-cat="seaside" data-caption="Waves on the steps"><img data-img="fb940d85221e4adb" alt="White foamy waves crashing over a metal handrail and steps at the sea's edge" loading="lazy" decoding="async"><span class="caption">Waves on the steps</span></button>
+      <button class="photo" type="button" data-cat="seaside" data-caption="Rainbow cliff steps"><img data-img="1479c60e914133c6" alt="Steep concrete cliff stairs painted in rainbow colours with blue railings, zigzagging up the cliff face" loading="lazy" decoding="async"><span class="caption">Rainbow cliff steps</span></button>
+      <button class="photo" type="button" data-cat="seaside" data-caption="The lifeguard on patrol"><img data-img="dd1d0890ce4ac08c" alt="An RNLI lifeguard in red riding a quad bike along a busy sandy beach, seen from behind" loading="lazy" decoding="async"><span class="caption">The lifeguard on patrol</span></button>
+      <button class="photo" type="button" data-cat="seaside" data-caption="Young gull taking off"><img data-img="04f2e266586890a3" alt="A young mottled brown gull taking off from the sand with wings spread and feet dangling" loading="lazy" decoding="async"><span class="caption">Young gull taking off</span></button>
+      <button class="photo" type="button" data-cat="seaside" data-caption="Gull in flight"><img data-img="74763a10ff95e3e8" alt="A white gull with a yellow beak flying against a clear blue sky, wings raised" loading="lazy" decoding="async"><span class="caption">Gull in flight</span></button>
+      <button class="photo" type="button" data-cat="seaside" data-caption="Orange boat at sea"><img data-img="b141accc0100ac02" alt="An orange and white boat speeding across a dark blue sea, throwing up white spray" loading="lazy" decoding="async"><span class="caption">Orange boat at sea</span></button>
+      <button class="photo" type="button" data-cat="seaside" data-caption="Fishing boat in the harbour"><img data-img="e53db3d4dd20d11b" alt="A blue, white and red fishing boat moored in a busy harbour full of other boats" loading="lazy" decoding="async"><span class="caption">Fishing boat in the harbour</span></button>
+      <button class="photo" type="button" data-cat="seaside" data-caption="Jumping into the harbour"><img data-img="baf71db12022a907" alt="A young man in black shorts caught mid-air jumping into harbour water, arms raised, seafront buildings behind him" loading="lazy" decoding="async"><span class="caption">Jumping into the harbour</span></button>
+      <button class="photo" type="button" data-cat="seaside" data-caption="Steps into the sea"><img data-img="115fc51ff44f3b22" alt="Green algae-covered concrete steps with a metal handrail leading down into foamy sea water" loading="lazy" decoding="async"><span class="caption">Steps into the sea</span></button>
+      <button class="photo" type="button" data-cat="seaside" data-caption="Wave rolling in"><img data-img="1362a0ee602026fc" alt="A glassy green wave curling and breaking under a blue sky, two birds flying above" loading="lazy" decoding="async"><span class="caption">Wave rolling in</span></button>
+      <button class="photo" type="button" data-cat="seaside" data-caption="The harbour front"><img data-img="b793cd9d2c0d9979" alt="Historic harbour-front buildings behind moored boats, masts and a steam tug funnel" loading="lazy" decoding="async"><span class="caption">The harbour front</span></button>
+      <button class="photo" type="button" data-cat="seaside" data-caption="The lighthouse"><img data-img="812018500b248e1c" alt="A stone harbour lighthouse with a red lantern roof and a Latin inscription carved round it" loading="lazy" decoding="async"><span class="caption">The lighthouse</span></button>
+      <button class="photo" type="button" data-cat="seaside" data-caption="Pilot boat in the harbour"><img data-img="8afcf658d69bb794" alt="An orange and black pilot boat moving through the harbour past moored yachts" loading="lazy" decoding="async"><span class="caption">Pilot boat in the harbour</span></button>
+      <button class="photo" type="button" data-cat="seaside" data-caption="Pilot boat at speed"><img data-img="79f2e3916aa9ceb5" alt="An orange pilot boat speeding past a rocky breakwater, throwing up white spray" loading="lazy" decoding="async"><span class="caption">Pilot boat at speed</span></button>
+      <button class="photo" type="button" data-cat="seaside" data-caption="Waves on the rocks"><img data-img="6e5ff285190dcdf0" alt="A wave splashing white foam over dark red and black breakwater rocks" loading="lazy" decoding="async"><span class="caption">Waves on the rocks</span></button>
+      <button class="photo" type="button" data-cat="cars" data-caption="Mercedes-AMG, front"><img data-img="31fff798c0b04c1e" alt="Front three-quarter view of a grey Mercedes-AMG hatchback at dusk, number plate blurred" loading="lazy" decoding="async"><span class="caption">Mercedes-AMG, front</span></button>
+      <button class="photo" type="button" data-cat="cars" data-caption="Mercedes-AMG, rear"><img data-img="cf5d95332f91016b" alt="Rear three-quarter view of a grey Mercedes-AMG hatchback with a roof spoiler, number plate blurred" loading="lazy" decoding="async"><span class="caption">Mercedes-AMG, rear</span></button>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="background">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>About <span>me</span></h2>
+      <p>Software Engineering student. Primary school volunteer. Keen photographer.</p>
+    </div>
+    <ol class="timeline">
+      <li><span class="when">Sep 2025 to May 2029</span><h3>BEng Software Engineering with Foundation Year</h3><p>Full time at <strong>Regent College London</strong>. Classes are on Tuesdays and Wednesdays, so the other weekdays are free.</p></li>
+      <li><span class="when">January 2026</span><h3>Two Credly badges</h3><p><strong>IT Customer Support Basics</strong> and <strong>Introduction to IoT</strong>.</p></li>
+      <li><span class="when">Past 2 to 3 years</span><h3>Volunteer at Archbishop Courtenay Primary School</h3><p>I help with school trips, watch over the children and lend a hand around the school. I also take photos at school events.</p></li>
+      <li><span class="when">Now</span><h3>Photography around Maidstone</h3><p>I shoot school events, sport and family portraits locally. I also photograph buildings and nature for myself. I am new to this, and each shoot teaches me something.</p></li>
+    </ol>
+    <div class="facts">
+      <div class="fact"><div class="k">Based in</div><div class="v">Maidstone, Kent</div></div>
+      <div class="fact"><div class="k">Languages</div><div class="v">Bulgarian and English<small>Bulgarian is my first language. My English is fluent.</small></div></div>
+      <div class="fact"><div class="k">Driving</div><div class="v">UK B+E licence<small>Car and trailer</small></div></div>
+      <div class="fact"><div class="k">Right to work</div><div class="v">Settled Status<small>I can work in the UK. No sponsorship needed.</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="contact-card">
+      <h2>Get in<br><span>touch</span></h2>
+      <p>Email is the best way to reach me. I am happy to talk about photography, school or office work, or junior IT jobs in and around Maidstone.</p>
+      <div class="mail-line">
+        <span class="addr">mir071191@gmail.com</span>
+        <a class="btn solid" href="mailto:mir071191@gmail.com?subject=Hello%20Miroslav">Write to me</a>
+        <button class="btn" type="button" id="copy-email">Copy email</button>
+      </div>
+      <div class="copy-note" id="copy-note" role="status" aria-live="polite"></div>
+      <div class="elsewhere">
+        <a class="btn" href="https://www.behance.net/gallery/247179695/My-Photo" target="_blank" rel="noopener">Behance (my photos)</a>
+        <a class="btn" href="https://github.com/mir071191-netizen" target="_blank" rel="noopener">GitHub (my code)</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+  <figure>
+    <img id="lb-img" data-img="c8f6f14282072410" alt="">
+    <figcaption id="lb-caption"></figcaption>
+  </figure>
+  <button class="lb-btn lb-close" type="button" id="lb-close" aria-label="Close photo">&times;</button>
+  <button class="lb-btn lb-prev" type="button" id="lb-prev" aria-label="Previous photo">&#8249;</button>
+  <button class="lb-btn lb-next" type="button" id="lb-next" aria-label="Next photo">&#8250;</button>
+</div>
+
+<footer>
+  <div class="wrap foot-in">
+    <span class="who">Miroslav</span>
+    <span>Photography and software. Maidstone, Kent.</span>
+    <a href="#work">Work</a><a href="#photos">Photos</a><a href="#background">About</a><a href="#contact">Contact</a>
+  </div>
+</footer>
+
+<script src="photos-0.js"></script>
+<script src="photos-1.js"></script>
+<script src="photos-2.js"></script>
+<script src="photos-3.js"></script>
+<script src="photos-4.js"></script>
+<script src="photos-5.js"></script>
+<script>document.querySelectorAll("img[data-img]").forEach(function(im){var u=window.__P&&window.__P[im.getAttribute("data-img")];if(u)im.src=u;});</script>
+<script>
+(function(){
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  function select(tab, focus){
+    tabs.forEach(function(t){
+      var on = t === tab;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    });
+    if (focus) tab.focus();
+  }
+  tabs.forEach(function(tab, i){
+    tab.addEventListener('click', function(){ select(tab, false); });
+    tab.addEventListener('keydown', function(e){
+      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft'){
+        e.preventDefault();
+        var next = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+        select(next, true);
+      }
+    });
+  });
+
+  var photos = Array.prototype.slice.call(document.querySelectorAll('.photo'));
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var f = btn.getAttribute('data-filter');
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      photos.forEach(function(ph){ ph.hidden = f !== 'all' && ph.getAttribute('data-cat') !== f; });
+    });
+  });
+  function visiblePhotos(){ return photos.filter(function(ph){ return !ph.hidden; }); }
+  var lb = document.getElementById('lightbox');
+  var lbImg = document.getElementById('lb-img');
+  var lbCap = document.getElementById('lb-caption');
+  var current = 0, lastFocus = null;
+  function show(i){
+    var list = visiblePhotos();
+    current = (i + list.length) % list.length;
+    var img = list[current].querySelector('img');
+    lbImg.src = img.src;
+    lbImg.alt = img.alt;
+    lbCap.textContent = list[current].getAttribute('data-caption') + ' (' + (current + 1) + ' of ' + list.length + ')';
+  }
+  function openLb(i){
+    lastFocus = document.activeElement;
+    show(i);
+    lb.hidden = false;
+    lb.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    document.getElementById('lb-close').focus();
+  }
+  function closeLb(){
+    lb.classList.remove('open');
+    lb.hidden = true;
+    lbImg.removeAttribute('src');
+    document.body.style.overflow = '';
+    if (lastFocus) lastFocus.focus();
+  }
+  photos.forEach(function(btn){ btn.addEventListener('click', function(){ openLb(visiblePhotos().indexOf(btn)); }); });
+  document.getElementById('lb-close').addEventListener('click', closeLb);
+  document.getElementById('lb-prev').addEventListener('click', function(){ show(current - 1); });
+  document.getElementById('lb-next').addEventListener('click', function(){ show(current + 1); });
+  lb.addEventListener('click', function(e){ if (e.target === lb) closeLb(); });
+  document.addEventListener('keydown', function(e){
+    if (lb.hidden) return;
+    if (e.key === 'Escape') closeLb();
+    if (e.key === 'ArrowLeft') show(current - 1);
+    if (e.key === 'ArrowRight') show(current + 1);
+  });
+  var btn = document.getElementById('copy-email');
+  var note = document.getElementById('copy-note');
+  btn.addEventListener('click', function(){
+    var email = 'mir071191@gmail.com';
+    function done(){ note.textContent = 'Copied. ' + email + ' is on your clipboard.'; }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = email; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); }
+      catch (err) { note.textContent = 'Copy did not work here. The address is ' + email; }
+      document.body.removeChild(ta);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(email).then(done, fallback);
+    } else { fallback(); }
+  });
+})();
+</script>
+</body>
+</html>
