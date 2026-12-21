@@ -97,11 +97,11 @@
   }
 
 
-  .profile-photo{position:absolute;z-index:2;top:104px;right:max(20px,calc((100vw - 1160px)/2));width:112px;margin:0}
-  .profile-photo img{width:100%;aspect-ratio:1;object-fit:cover;object-position:center 18%;border:3px solid var(--green);border-radius:50%;box-shadow:0 12px 32px rgba(0,0,0,.5);background:#0a2111}
+  .profile-photo{position:absolute;z-index:2;top:104px;right:max(20px,calc((100vw - 1160px)/2));width:112px;height:112px;margin:0}
+  .profile-photo img{display:block;width:112px;height:112px;aspect-ratio:1;object-fit:cover;object-position:center 18%;border:3px solid var(--green);border-radius:50%;box-shadow:0 12px 32px rgba(0,0,0,.5);background:#0a2111}
   @media (max-width:720px){
-    .profile-photo{top:88px;right:20px;width:84px}
-    .profile-photo img{border-radius:50%;box-shadow:0 10px 26px rgba(0,0,0,.5)}
+    .profile-photo{top:88px;right:20px;width:84px;height:84px}
+    .profile-photo img{width:84px;height:84px;border-radius:50%;box-shadow:0 10px 26px rgba(0,0,0,.5)}
     .hero-in{min-height:820px}
   }
 
