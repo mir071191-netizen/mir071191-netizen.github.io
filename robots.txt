@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mir071191-netizen.github.io/sitemap.xml
